@@ -2,12 +2,13 @@
 layout: single
 author_profile: true
 classes: wide
-title: ""
+title: "Portfolio"
 permalink: /
 ---
 
-## Hi, I'm Nettie (a.k.a Jeanette), an M.S. in Geographic Information Science student at Clark University and a Research Associate at Extractives@Clark. 
-This site is a home for selected research, mapping, and geospatial work.
+## Hi, I'm Nettie
+
+I'm an M.S. student in Geographic Information Science at Clark University and a Research Associate at Extractives@Clark. This site is a home for selected research, mapping, and geospatial work.
 
 ## Selected Work
 
@@ -18,12 +19,12 @@ This site is a home for selected research, mapping, and geospatial work.
   <div class="grid__item">
     <article class="archive__item">
       {% if project.image %}
-      <a href="{{ project.url | default: '/about/' }}">
+        {% if project.url %}<a href="{{ project.url | relative_url }}">{% endif %}
         <img src="{{ project.image | relative_url }}" alt="{{ project.image_alt | default: project.title | escape }}">
-      </a>
+        {% if project.url %}</a>{% endif %}
       {% endif %}
       <h3 class="archive__item-title">
-        {% if project.url %}<a href="{{ project.url }}">{{ project.title | escape }}</a>{% else %}{{ project.title | escape }}{% endif %}
+        {% if project.url %}<a href="{{ project.url | relative_url }}">{{ project.title | escape }}</a>{% else %}{{ project.title | escape }}{% endif %}
       </h3>
       <p>{{ project.description | escape }}</p>
       {% if project.tags %}<p><strong>Focus:</strong> {{ project.tags | join: ", " | escape }}</p>{% endif %}

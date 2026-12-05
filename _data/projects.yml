@@ -1,16 +1,11 @@
-# Add one entry per project to build the portfolio cards on the homepage.
-# Example fields:
-# - title: Project title
-#   description: What you did and the result or impact.
-#   url: /projects/project-slug/  # or an external URL
-#   image: /assets/images/project-image.jpg
-#   image_alt: Short description of the image
-#   tags:
-#     - GIS
-#     - Research
+# Add one entry per project. Set url to a project page (for example,
+# /projects/tile-finder/) or an external project link. Add image files under
+# assets/images/ and use their site path, such as /assets/images/tile-finder.png.
 - title: Tile Finder Tool
   description: I created a quick script that determines the required Sentinel-2 tiles and WRS path/rows for a user-inputted AOI.
-  url: 
-  image:
-  image_alt: 
-[]
+  url: ""
+  image: ""
+  image_alt: ""
+  tags:
+    - GIS
+    - Remote sensing
