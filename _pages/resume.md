@@ -1,6 +1,6 @@
 ---
-title: "CV"
+title: "Resume"
 layout: categories
-permalink: /CV/
+permalink: /resume/
 author_profile: true
 ---
