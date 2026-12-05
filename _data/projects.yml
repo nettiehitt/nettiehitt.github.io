@@ -1,11 +1,15 @@
 # Add one entry per project. Set url to a project page (for example,
 # /projects/tile-finder/) or an external project link. Add image files under
 # assets/images/ and use their site path, such as /assets/images/tile-finder.png.
+- title: Glacial Change Detection in Kenai Fjords National Park
+  description: A research project focused on using unsupervised classification methods to detect glacial extend change in Alaska. Co-created with Bri Culligan.
+  url: "https://storymaps.arcgis.com/stories/8a485f46c1d54ecca9f30a9e56462b9c"
+  image: "assets/images/NorthwesternGIF.gif"
+  image_alt: ""
+  tags: ""
 - title: Tile Finder Tool
-  description: I created a quick script that determines the required Sentinel-2 tiles and WRS path/rows for a user-inputted AOI.
+  description: A quick script that determines the required Sentinel-2 tiles and WRS path/rows for a user-inputted AOI.
   url: "https://github.com/nettiehitt/Tile_Finder"
   image: "assets/images/tile_finder_cover_pic.png"
   image_alt: ""
-  tags:
-    - GIS
-    - Remote sensing
+  tags: ""
