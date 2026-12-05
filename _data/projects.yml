@@ -1,10 +1,15 @@
 # Add one entry per project. Set url to a project page (for example,
 # /projects/tile-finder/) or an external project link. Add image files under
 # assets/images/ and use their site path, such as /assets/images/tile-finder.png.
+- title: Uncovering temporal patterns of forest loss using change detection in El Sira conservation area
+  description: A research project/illustrated paper I produced for the Chancay-Amazonia Connection project.
+  image: "Scrap_Centro_2026_change.png"
+  image_alt: ""
+  tags: ""
 - title: Glacial Change Detection in Kenai Fjords National Park
   description: A research project focused on using unsupervised classification methods to detect glacial extend change in Alaska. Co-created with Bri Culligan.
   url: "https://storymaps.arcgis.com/stories/8a485f46c1d54ecca9f30a9e56462b9c"
-  image: "assets/images/BearGIF.gif"
+  image: "assets/images/BearGlacierGIF.gif"
   image_alt: ""
   tags: ""
 - title: Tile Finder Tool
