@@ -27,7 +27,6 @@ I am currently a M.S. student in Geographic Information Science at Clark Univers
         {% if project.url %}<a href="{{ project.url | relative_url }}">{{ project.title | escape }}</a>{% else %}{{ project.title | escape }}{% endif %}
       </h3>
       <h5>{{ project.description | escape }}</h5>
-      {% if project.tags %}<p><strong>Focus:</strong> {{ project.tags | join: ", " | escape }}</p>{% endif %}
     </article>
   </div>
   {% endfor %}
