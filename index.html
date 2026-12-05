@@ -26,7 +26,7 @@ I am currently a M.S. student in Geographic Information Science at Clark Univers
       <h3 class="archive__item-title">
         {% if project.url %}<a href="{{ project.url | relative_url }}">{{ project.title | escape }}</a>{% else %}{{ project.title | escape }}{% endif %}
       </h3>
-      <h5>{{ project.description | escape }}</h5>
+      <p class="project-description">{{ project.description | escape }}</p>
     </article>
   </div>
   {% endfor %}

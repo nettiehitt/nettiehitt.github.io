@@ -1,0 +1,51 @@
+---
+---
+
+@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}";
+@import "minimal-mistakes";
+
+/* Give project cards more room while keeping the grid responsive. */
+.grid__wrapper {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.grid__item {
+  width: auto;
+  margin: 0;
+}
+
+.archive__item {
+  height: 100%;
+  padding: 1rem;
+}
+
+.project-description {
+  font-size: 0.88rem;
+  line-height: 1.55;
+}
+
+/* Enlarge the author photo and keep its bio readable beneath it. */
+.author__avatar {
+  width: 220px;
+}
+
+.author__avatar img {
+  max-width: 100%;
+}
+
+.author__bio {
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
+@media (max-width: 600px) {
+  .grid__wrapper {
+    grid-template-columns: 1fr;
+  }
+
+  .author__avatar {
+    width: 180px;
+  }
+}
