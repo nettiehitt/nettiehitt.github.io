@@ -4,6 +4,11 @@ layout: categories
 permalink: /resume/
 author_profile: true
 ---
+<p>
+  <a href="{{ '/assets/images/Hitt_Resume_v12.05.pdf' | relative_url }}" class="btn" download>
+    Download PDF
+  </a>
+</p>
 
 <iframe
   src="{{ '/assets/images/Hitt_Resume_v12.05.pdf' | relative_url }}"
@@ -15,8 +20,3 @@ author_profile: true
   <a href="{{ '/assets/images/Hitt_Resume_v12.05.pdf' | relative_url }}" download>Download my resume</a>
 </iframe>
 
-<p>
-  <a href="{{ '/assets/images/Hitt_Resume_v12.05.pdf' | relative_url }}" class="btn" download>
-    Download PDF
-  </a>
-</p>
