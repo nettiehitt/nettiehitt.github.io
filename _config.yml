@@ -60,7 +60,7 @@ plugins:
 
 author:
   avatar : /assets/images/headshot.jpg
-  bio    : M.S. student in Geographic Information Science at Clark University            Research Associate at Extractives@Clark
+  bio    : M.S. student in Geographic Information Science at Clark University               Research Associate at Extractives@Clark
   links:
     - label: LinkedIn
       icon: "fas fa-fw fa-link"
