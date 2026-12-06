@@ -6,17 +6,17 @@ author_profile: true
 ---
 
 <iframe
-  src="{{ '/assets/Hitt_Resume_v12.05.pdf' | relative_url }}"
+  src="{{ '/assets/images/Hitt_Resume_v12.05.pdf' | relative_url }}"
   width="100%"
   height="800"
   style="border: 1px solid #ddd;"
 >
   Your browser cannot display PDFs.
-  <a href="{{ '/assets/Hitt_Resume_v12.05.pdf' | relative_url }}" download>Download my resume</a>
+  <a href="{{ '/assets/images/Hitt_Resume_v12.05.pdf' | relative_url }}" download>Download my resume</a>
 </iframe>
 
 <p>
-  <a href="{{ '/assets/Hitt_Resume_v12.05.pdf' | relative_url }}" class="btn" download>
+  <a href="{{ '/assets/images/Hitt_Resume_v12.05.pdf' | relative_url }}" class="btn" download>
     Download PDF
   </a>
 </p>
