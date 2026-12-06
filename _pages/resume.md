@@ -1,6 +1,6 @@
 ---
 title: "Resume"
-layout: categories
+layout: splash
 permalink: /resume/
 author_profile: true
 ---
